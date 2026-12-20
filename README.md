@@ -145,7 +145,7 @@ npm run start:api
 
 ```bash
 npm test           # roda a suíte Vitest inteira — 100% offline
-npm run typecheck  # npx tsc --noEmit
+npm run typecheck  # npx tsrs --noEmit
 ```
 
 Nenhum teste baixa modelo, acessa rede ou depende de Docker: `embeddings.ts` (Xenova), `openrouter.ts` e `neo4j-store.ts` têm seus módulos externos (`@xenova/transformers`, `fetch`, `neo4j-driver`) mockados nos testes, e os casos de uso (`ingest`, `ask`) são testados com um `FakeEmbedder` e um `FakeLLM` determinísticos (`tests/helpers/`).
