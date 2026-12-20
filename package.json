@@ -12,10 +12,10 @@
     "pergunte-ao-estatuto": "./dist/cli.js"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.build.json",
+    "build": "tsrs -p tsconfig.build.json",
     "test": "vitest run",
     "test:watch": "vitest",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsrs --noEmit",
     "cli": "tsx src/cli.ts",
     "start:api": "tsx src/api.ts"
   },
@@ -32,8 +32,8 @@
   },
   "devDependencies": {
     "@types/node": "^20.19.43",
+    "tsrs": "^7.1.0",
     "tsx": "^4.23.1",
-    "typescript": "^7.0.2",
     "vitest": "^4.1.10"
   },
   "overrides": {
